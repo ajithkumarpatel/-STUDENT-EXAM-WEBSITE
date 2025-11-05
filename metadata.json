@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy of Student Online Exam",
+  "description": "A web application for students to take online exams. Students can enter an exam code to start, answer questions within a time limit, and view their results upon submission. The application connects to a Firebase Firestore database.",
+  "requestFramePermissions": []
+}
